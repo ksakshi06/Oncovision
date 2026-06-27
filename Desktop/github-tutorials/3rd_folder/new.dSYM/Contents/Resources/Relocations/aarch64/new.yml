@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/sakshikumari/Desktop/github-tutorials/3rd_folder/new'
+relocations:     []
+...
